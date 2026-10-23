@@ -20,7 +20,7 @@ The goal is to analyze:
 
 Longer term, I'm interested in how AI can help sales teams identify what actually needs attention without adding another layer of CRM administration.
 
-[Analyze your pipeline](https://cairn-pipeline-analyzer.vercel.app) · [View the repository](https://github.com/patrickarvia/cairn-pipeline-analyzer)
+[Analyze your pipeline](https://cairn-pipeline-analyzer.vercel.app) · [Product overview](https://patrickarvia.com/pipeline-analyzer/) · [View the repository](https://github.com/patrickarvia/cairn-pipeline-analyzer)
 
 ## Tools & Experiments
 
@@ -37,7 +37,7 @@ It looks at signals such as:
 - Security and legal
 - Next-step discipline
 
-[Open the calculator](https://patrickarvia.github.io/cairn-pipeline-calculator/) · [View the repository](https://github.com/patrickarvia/cairn-pipeline-calculator)
+[Open the calculator](https://patrickarvia.github.io/cairn-pipeline-calculator/) · [Product overview](https://patrickarvia.com/deal-calculator/) · [View the repository](https://github.com/patrickarvia/cairn-pipeline-calculator)
 
 ### Pawstop
 
@@ -47,7 +47,7 @@ Pawstop finds potential stops along a real route, then evaluates them based on d
 
 Built as a product experiment in routing, scoring, location discovery, and user experience.
 
-[Try Pawstop](https://pawstop-one.vercel.app/) · [View the repository](https://github.com/patrickarvia/pawstop)
+[Try Pawstop](https://pawstop-one.vercel.app/) · [Product overview](https://patrickarvia.com/pawstop/) · [View the repository](https://github.com/patrickarvia/pawstop)
 
 ## Latest Writing
 
