@@ -47,7 +47,7 @@ Pawstop finds potential stops along a real route, then evaluates them based on d
 
 Built as a product experiment in routing, scoring, location discovery, and user experience.
 
-[Try Pawstop](https://pawstop-one.vercel.app/) · [Product overview](https://patrickarvia.com/pawstop/) · [View the repository](https://github.com/patrickarvia/pawstop)
+[Download on the App Store](https://apps.apple.com/us/app/pawstop/id6838907500) · [Try the web app](https://pawstop-one.vercel.app/) · [Product overview](https://patrickarvia.com/pawstop/) · [View the repository](https://github.com/patrickarvia/pawstop)
 
 ## Latest Writing
 
