@@ -1,4 +1,4 @@
-[![Cairn GTM](./cairn-gtm-header.png)](https://cairngtm.com)
+[![Cairn GTM — Building useful things.](./cairn-gtm-header-white.webp)](https://cairngtm.com)
 
 # Patrick Arvia
 
